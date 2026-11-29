@@ -1,8 +1,61 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
-  height: 100vh;
+  margin: 0;
+  min-height: 100vh;
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
-  font-family: Arial;
+  padding: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #111111;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 0.75rem;
+}
+
+.color-display {
+  margin: 0 0 1.25rem;
+  font-size: 1.1rem;
+}
+
+#color-name {
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+#change-color-btn {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: 2px solid currentColor;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.85);
+  color: #111111;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+#change-color-btn:hover {
+  background-color: #ffffff;
+}
+
+#change-color-btn:active {
+  transform: scale(0.97);
+}
+
+#change-color-btn:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
 }
